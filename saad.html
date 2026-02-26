@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+
+
+
+
+    <input id="inputone" type="text" placeholder="secod vlaue">
+  
+    <br>
+
+     <input id="inputtwo" type="text" placeholder="enter your first vlaue">
+
+
+     <button id="clicknow"> click now</button>
+          <span id="result"> 0 </span>
+
+  
+
+          <script>
+
+
+    var inputone = document.getElementById("inputone")
+
+     var inputtwo = document.getElementById("inputtwo")
+
+      var result = document.getElementById("result")
+      
+        var clicknow = document.getElementById("clicknow")
+
+
+          clicknow.addEventListener("click", () =>{
+
+           var nam = parseFloat(inputone.value)
+               var nam1 = parseFloat(inputtwo.value)
+             result.textContent = nam + nam1 
+
+          })
+
+
+
+
+
+
+
+
+
+
+          </script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
